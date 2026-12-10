@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: manavault
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  liquibase:
+    enabled: true
+    change-log: classpath:db/changelog/db.changelog-master.yaml
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+app:
+  s3:
+    bucket: ${S3_BUCKET:manavault-card-images-connor}
+    region: ${AWS_REGION:us-east-1}

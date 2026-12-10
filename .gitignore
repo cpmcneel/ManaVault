@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.idea/
+.vscode/
+**/target/
+**/node_modules/
+**/dist/

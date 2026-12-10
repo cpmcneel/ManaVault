@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: changes/001-create-card-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: changes/002-add-card-image.yaml
+      relativeToChangelogFile: true

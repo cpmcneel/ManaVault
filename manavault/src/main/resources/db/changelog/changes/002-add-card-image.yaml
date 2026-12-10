@@ -1,0 +1,15 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-add-card-image
+      author: manavault
+      changes:
+        - addColumn:
+            tableName: cards
+            columns:
+              - column:
+                  name: image_key
+                  type: VARCHAR(1024)
+      rollback:
+        - dropColumn:
+            tableName: cards
+            columnName: image_key

@@ -1,0 +1,44 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-card-table
+      author: manavault
+      changes:
+        - createTable:
+            tableName: cards
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: set_name
+                  type: VARCHAR(255)
+              - column:
+                  name: color
+                  type: VARCHAR(100)
+              - column:
+                  name: card_type
+                  type: VARCHAR(255)
+              - column:
+                  name: rarity
+                  type: VARCHAR(100)
+              - column:
+                  name: quantity
+                  type: INTEGER
+                  defaultValueNumeric: 1
+                  constraints:
+                    nullable: false
+              - column:
+                  name: condition
+                  type: VARCHAR(100)
+      rollback:
+        - dropTable:
+            tableName: cards
